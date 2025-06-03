@@ -57,8 +57,8 @@ function adfFromText(text) {
 }
 
 async function sendToJira(summary, descriptionText, issueType = "Oportunidad") {
+  const result = {success: false, data: null, message: ""}
   const url = `${JIRA_BASE_URL}/rest/api/3/issue`;
-
   const payload = {
       fields: {
           project: {
@@ -84,11 +84,17 @@ async function sendToJira(summary, descriptionText, issueType = "Oportunidad") {
           }
       });
 
-      console.log("✅ Jira issue created:", response.data.key);
+      console.log("Jira issue created:", response.data.key);
+      result.success = true
+      result.data = response.data
   } catch (error) {
-      console.error("❌ Error:", error.response?.status, error.response?.data);
+      const errorMessage = error.response?.status || error.response?.data
+      result.message = errorMessage
+      console.error("Error:", error.response?.status, error.response?.data);
       throw new Error("Jira API error");
+      
   }
+  return result
 }
 
 app.get('/jira', async (req, res) => {
@@ -116,6 +122,24 @@ app.get('/jira/:id', async (req, res) => {
   try {
       await sendToJira(summary, descriptionText);
       res.status(200).send("Jira issue created successfully");
+  } catch (error) {
+      res.status(500).send("Error creating Jira issue: " + error.message);
+  }
+});
+
+
+app.post('/jiraDeal', async (req, res) => {
+  const {id} = req.body;
+
+  const [row] = await connection_onsales.execute('select * from tb_deals d inner join tb_deal_steps ds on ds.deal_steps_id  = d.deal_steps_id where d.deals_id = ?', [id]);
+
+  const summary = `${row[0].deals_id} - ${row[0].deals_title}`;
+  const descriptionText = `Descripción de la oportunidad de venta: ${row[0].deals_title}\nFecha comprometida: ${row[0].deal_expected_close}\nEtapa de venta: ${row[0].deal_steps_descr}\nPaís : ${row[0].pais}`;
+  
+
+  try {
+      const response = await sendToJira(summary, descriptionText);
+      res.status(200).send(response);
   } catch (error) {
       res.status(500).send("Error creating Jira issue: " + error.message);
   }
