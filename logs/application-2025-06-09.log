@@ -1,0 +1,42 @@
+2025-06-09T18:18:22.028Z info: MT2005 - FACTURACIÓN PANAMA - SERVICIO REESTABLECIDO
+2025-06-09T18:18:22.030Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:18:22.558Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:19:15.951Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:19:15.953Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:19:16.505Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:23:43.287Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:23:43.288Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:23:44.745Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:23:44.746Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:23:45.296Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:24:02.740Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:24:02.742Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:24:03.237Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:29:56.365Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:29:56.366Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:29:56.954Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:32:30.168Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:32:30.169Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:32:30.660Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:42:56.747Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:42:56.749Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:42:57.252Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:45:58.477Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:45:58.479Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:45:59.140Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:46:57.614Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:46:57.616Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:46:58.284Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:50:06.158Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:50:06.160Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:50:06.794Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:50:18.203Z error: Error al solicitar envío a JIRA axios is not defined
+2025-06-09T18:50:57.152Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:50:57.154Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:50:57.687Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T18:51:07.188Z error: Error al solicitar envío a JIRA axios is not defined
+2025-06-09T18:51:38.993Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:51:38.995Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:51:40.246Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T18:51:40.248Z info: Servidor funcionando en el puerto 3010
+2025-06-09T18:51:40.827Z info: Conexión establecida con la base de datos onFinance MySQL.
