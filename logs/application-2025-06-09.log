@@ -40,3 +40,765 @@
 2025-06-09T18:51:40.246Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
 2025-06-09T18:51:40.248Z info: Servidor funcionando en el puerto 3010
 2025-06-09T18:51:40.827Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:07:45.365Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:07:45.367Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:07:45.896Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:07:50.621Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:07:50.622Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:07:51.204Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:08:14.568Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:08:14.569Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:08:15.072Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:08:20.308Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:08:20.310Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:08:20.878Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:13:30.947Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:13:30.949Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:13:31.526Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:16:53.585Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:16:53.587Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:16:54.295Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:16:58.029Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:17:05.149Z info: Encabezado consultado exitosamente: [object Promise]
+2025-06-09T19:17:05.285Z error: Error al consultar la base de datos: Error: Table 'onfinance30.tb_deals' doesn't exist
+2025-06-09T19:17:56.506Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:17:56.508Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:17:57.046Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:17:59.892Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:17:59.967Z error: Error al consultar la base de datos: Error: Table 'onfinance30.tb_deals' doesn't exist
+2025-06-09T19:18:06.146Z info: Encabezado consultado exitosamente: [object Object]
+2025-06-09T19:18:42.647Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:18:42.649Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:18:43.594Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:18:43.596Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:18:44.820Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:18:44.822Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:18:45.348Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:19:00.529Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:19:00.622Z info: Base de datos consultada correctamente
+2025-06-09T19:19:15.811Z info: Encabezado consultado exitosamente: [object Object]
+2025-06-09T19:20:33.874Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:20:33.958Z info: Base de datos consultada correctamente
+2025-06-09T19:20:45.246Z info: Encabezado consultado exitosamente: [object Object]
+2025-06-09T19:24:50.420Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:24:50.421Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:24:51.192Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:24:51.731Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:24:51.844Z info: Base de datos consultada correctamente
+2025-06-09T19:24:54.918Z info: Encabezado consultado exitosamente: [object Object]
+2025-06-09T19:25:15.493Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:25:15.495Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:25:16.418Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:25:29.269Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:25:29.271Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:25:29.760Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:26:19.594Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:26:19.596Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:26:20.100Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:26:28.204Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:26:28.205Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:26:28.769Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:26:36.082Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:26:36.084Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:26:36.659Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:26:41.483Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:26:41.624Z info: Base de datos consultada correctamente
+2025-06-09T19:26:59.002Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:26:59.004Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:26:59.551Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:27:10.304Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:27:10.306Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:27:10.840Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:28:58.210Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:28:58.212Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:28:58.765Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:29:02.521Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:29:02.523Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:29:02.981Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:33:30.259Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:33:30.260Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:33:31.887Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:33:31.889Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:33:32.456Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:33:34.648Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 0123
+2025-06-09T19:33:34.730Z info: Base de datos consultada correctamente
+2025-06-09T19:34:09.362Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:34:09.488Z info: Base de datos consultada correctamente
+2025-06-09T19:34:38.420Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:34:38.422Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:34:39.019Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:34:54.561Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:34:54.641Z info: Base de datos consultada correctamente
+2025-06-09T19:35:57.219Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:35:57.221Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:35:57.781Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:35:59.826Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:35:59.908Z info: Base de datos consultada correctamente
+2025-06-09T19:36:13.365Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:36:13.367Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:36:14.028Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:36:15.325Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:36:15.405Z info: Base de datos consultada correctamente
+2025-06-09T19:36:15.406Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: undefined
+2025-06-09T19:36:15.407Z error: Error al consultar la base de datos: ReferenceError: deals_id is not defined
+2025-06-09T19:36:57.808Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:36:57.923Z info: Base de datos consultada correctamente
+2025-06-09T19:37:27.887Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:37:27.891Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:37:28.481Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:37:30.851Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:37:30.933Z info: Base de datos consultada correctamente
+2025-06-09T19:37:33.077Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:37:33.079Z error: Error al consultar la base de datos: ReferenceError: deals_id is not defined
+2025-06-09T19:37:55.058Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:37:55.059Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:37:55.604Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:37:57.194Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:37:57.293Z info: Base de datos consultada correctamente
+2025-06-09T19:37:59.752Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:38:02.188Z info: Base de datos consultada correctamente
+2025-06-09T19:43:32.098Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:43:32.100Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:43:32.609Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:43:39.020Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:43:39.022Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:43:39.553Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:45:31.484Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:45:31.486Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:45:31.996Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:46:49.882Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:46:49.883Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:46:50.402Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:46:54.929Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:46:55.057Z info: Base de datos consultada correctamente
+2025-06-09T19:46:57.538Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:46:59.918Z info: Base de datos consultada correctamente
+2025-06-09T19:46:59.919Z info: Ejecutando consulta SQL:
+    SELECT
+       codigo, 
+       nombre_corto
+    FROM
+        ofxx004   
+    WHERE id = ?;  
+   id: 1
+2025-06-09T19:46:59.995Z info: Base de datos consultada correctamente
+2025-06-09T19:48:01.559Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:48:01.560Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:48:02.171Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:48:32.665Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:48:32.667Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:48:33.251Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:48:33.518Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:48:33.667Z info: Base de datos consultada correctamente
+2025-06-09T19:48:33.668Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:48:36.188Z info: Base de datos consultada correctamente
+2025-06-09T19:48:36.190Z info: Ejecutando consulta SQL:
+    SELECT
+       codigo, 
+       nombre_corto
+    FROM
+        ofxx004   
+    WHERE id = ?;  
+   id: 1
+2025-06-09T19:48:36.273Z info: Base de datos consultada correctamente
+2025-06-09T19:51:38.732Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:51:38.734Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:51:39.772Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:51:39.774Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:51:40.767Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:51:40.769Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:51:41.279Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:51:43.737Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:51:43.739Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:51:44.436Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:52:07.002Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:52:07.084Z info: Base de datos consultada correctamente
+2025-06-09T19:52:11.642Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:52:14.742Z info: Base de datos consultada correctamente
+2025-06-09T19:52:14.744Z info: Ejecutando consulta SQL:
+    SELECT
+       codigo, 
+       nombre_corto
+    FROM
+        ofxx004   
+    WHERE id = ?;  
+   id: 1
+2025-06-09T19:52:14.819Z info: Base de datos consultada correctamente
+2025-06-09T19:53:14.242Z info: MT2005 - ONSALES - INTEGRACIÓN JIRA - SERVICIO REESTABLECIDO
+2025-06-09T19:53:14.244Z info: Servidor funcionando en el puerto 3010
+2025-06-09T19:53:14.759Z info: Conexión establecida con la base de datos onFinance MySQL.
+2025-06-09T19:53:20.060Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:53:20.143Z info: Base de datos consultada correctamente
+2025-06-09T19:53:22.622Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:53:25.068Z info: Base de datos consultada correctamente
+2025-06-09T19:53:25.069Z info: Ejecutando consulta SQL:
+    SELECT
+       codigo, 
+       nombre_corto
+    FROM
+        ofxx004   
+    WHERE id = ?;  
+   id: 1
+2025-06-09T19:53:25.182Z info: Base de datos consultada correctamente
+2025-06-09T19:53:26.591Z info: Jira issue created:
+2025-06-09T19:53:46.849Z info: Ejecutando consulta SQL:
+    SELECT 
+        dl.deals_id as deals_number,
+        dl.deals_title,
+        dl.ofcm001_codigo as client_code,
+        stp.deal_steps_descr as deals_step_description,
+        dl.ofxx004_id as company_id
+    FROM
+        tb_deals as dl
+    LEFT JOIN
+        tb_deal_steps stp ON dl.deal_steps_id = stp.deal_steps_id
+    WHERE dl.deals_id = ?;  
+   deals_id: 50051
+2025-06-09T19:53:46.930Z info: Base de datos consultada correctamente
+2025-06-09T19:53:46.931Z info: Ejecutando consulta SQL:
+    SELECT
+        ofcm001.codigo as codigo_cliente,
+        ofcm001.nombre as nombre_cliente,
+        ofxx002.nombre_esp,
+        ofcm001.ciudad,   
+        ofcm001.direccion,
+        ofcm001.estado,
+        ofcm001.telf_1,
+        ofcm001.telf_2,
+        concat(oftr001.nombre_1,' ',oftr001.apellido_1) as ejecutivo_interno,	
+        ofcm010.nombre as politica_credito,    
+        ofcm001.cta_ingresos,
+        concat (ofgl004.codigo," => ", ofgl004.nombre) as cta_ingresos,
+        concat (cta_xcobrar.codigo," => ", cta_xcobrar.nombre) as cta_xcobrar,    
+        IF(ofcm001.clase = "V", "VIP", "Regular") as clase,
+        ofcm001.email_contacto_adm,
+        ofcm001.contacto_adm,
+        CASE
+            WHEN ofcm001.tipo_cliente = 'C' Then 'Comercial'
+            WHEN ofcm001.tipo_cliente = 'I' Then 'Intercompañía'
+            WHEN ofcm001.tipo_cliente = 'V' Then 'Canal de Venta'
+            WHEN ofcm001.tipo_cliente = 'T' Then 'Trabajador'
+            WHEN ofcm001.tipo_cliente = 'F' Then 'Fabricante'
+        END    
+        as tipo_cliente,
+        ofcm001.email_contacto_compras,
+        ofcm001.contacto_compras   
+    FROM ofcm001
+    LEFT JOIN 
+        ofxx002 ON ofcm001.pais = ofxx002.iso
+    LEFT JOIN
+        oftr001 ON ofcm001.ejecutivo_interno = oftr001.id
+    LEFT JOIN 
+        ofcm010 ON ofcm001.politica_credito = ofcm010.id
+    LEFT JOIN
+        ofgl004 ON ofcm001.cta_ingresos = ofgl004.codigo
+    LEFT JOIN
+        ofgl004 as cta_xcobrar ON   ofcm001.cta_xcobrar = cta_xcobrar.codigo  
+    WHERE ofcm001.codigo = ?;
+   client_code: B007
+2025-06-09T19:53:47.011Z info: Base de datos consultada correctamente
+2025-06-09T19:53:47.012Z info: Ejecutando consulta SQL:
+    SELECT
+       codigo, 
+       nombre_corto
+    FROM
+        ofxx004   
+    WHERE id = ?;  
+   id: 1
+2025-06-09T19:53:47.087Z info: Base de datos consultada correctamente

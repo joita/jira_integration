@@ -49,9 +49,10 @@ const sendToJira = async (
       },
     });
 
-    console.log("Jira issue created:", response.data.key);
+    logger.info("Jira issue created:", response.data.key);
     result.success = true;
     result.data = response.data;
+    result.message = "Jira Issue created successfully"
   } catch (error) {
     const errorMessage =
       error.response?.status || error.response?.data || error.stack || error;

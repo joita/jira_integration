@@ -41,7 +41,7 @@ const onfinancePool = mysql.createPool({
 });
 
 const onsalesPool = mysql.createPool({
-  ...dbOnfinanceConfig,
+  ...dbOnSalesConfig,
   connectTimeout: 10000, // 10 segundos
   acquireTimeout: 10000, // 10 segundos
 });
